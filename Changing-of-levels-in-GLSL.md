@@ -1,0 +1,1 @@
+[gpu_magic.pdf](https://github.com/matwey/fips3/files/1200000/gpu_magic.pdf)
