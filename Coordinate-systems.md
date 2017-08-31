@@ -1,3 +1,3 @@
-![coords_page_1](https://user-images.githubusercontent.com/1784493/28771129-ef389340-75e1-11e7-99e8-3eb49fd4661b.jpg)
+![scan903](https://user-images.githubusercontent.com/1784493/29919159-7784b372-8e48-11e7-9eff-2873bfed77e9.jpg)
 
-![coords_page_2](https://user-images.githubusercontent.com/1784493/28771139-f777ce36-75e1-11e7-8d22-3a91a3b24d5f.jpg)
+![scan904](https://user-images.githubusercontent.com/1784493/29919158-77841692-8e48-11e7-97f4-4beee87be7bd.jpg)
