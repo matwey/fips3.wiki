@@ -1,0 +1,18 @@
+For running Fips with GL ES, one needs to have Qt libraries build with `-opengl es2` configuration option. This is not something we can meet in a wild, especially on Linux x86_64 platforms. There is a Flatpak platform SDK which was crafted for this purpose.
+
+First, add the following flatpak remote repository to your system:
+```
+TODO
+```
+
+Then, branch `5.12-gles` of `org.kde.Sdk` can be installed from this repository:
+```
+flatpak --user install org.kde.Sdk//5.12-gles
+```
+
+When installed, we may run shell inside this platform SDK container:
+```
+flatpak run --user --share=network --share=ipc --socket=x11 --device=dri --command=bash org.kde.Sdk//5.12-gles
+```
+
+In this shell, all required tools for building Fips are already provided, and the application can be build as usual.
