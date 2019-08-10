@@ -16,3 +16,5 @@ flatpak --user run --share=network --share=ipc --socket=x11 --device=dri --comma
 ```
 
 In this shell, all required tools for building Fips are already provided, and the application can be build as usual.
+
+If you are unsure with your flatpak setup, the last two commands can be done with the upstream SDK `org.kde.Sdk//5.12`, given you have `flathub` repo added. Then, you get very similar environment with Qt 5.12 and ordinary OpenGL.
