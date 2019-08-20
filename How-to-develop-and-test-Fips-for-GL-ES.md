@@ -12,7 +12,7 @@ flatpak --user install org.kde.Sdk//5.12-gles
 
 When installed, we may run shell inside this platform SDK container:
 ```
-flatpak --user run --share=network --share=ipc --socket=x11 --device=dri --command=bash org.kde.Sdk//5.12-gles
+flatpak --user run --filesystem=$HOME --share=network --share=ipc --socket=x11 --device=dri --command=bash org.kde.Sdk//5.12-gles
 ```
 
 In this shell, all required tools for building Fips are already provided, and the application can be build as usual.
