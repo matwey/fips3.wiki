@@ -1,10 +1,10 @@
 ### CMake
-1. Go to `CMakeLists.txt` and update version
+Go to `CMakeLists.txt` and `dist/freedesktop/space.fips.Fips.metainfo.xml` to update version.
 
 ### Git tag
-1. Commit the chage with `git commit -a -v -S`
+1. Commit the changes with `git commit -a -v -S`
 2. Make signed tag `git tag -s 3.x.x`
-3. `git push origin —tags`
+3. Push the changes `git push origin —tags`
 
 ### Wait for CI
 1. Wait for [travis](https://travis-ci.org/matwey/fips) and [appvevor](https://ci.appveyor.com/project/matwey/fips3)
