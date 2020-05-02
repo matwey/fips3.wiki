@@ -7,7 +7,8 @@ Go to `CMakeLists.txt` and `dist/freedesktop/space.fips.Fips.metainfo.xml` to up
 3. Push the changes `git push origin —tags`
 
 ### Wait for CI
-1. Wait for [travis](https://travis-ci.org/matwey/fips) and [appvevor](https://ci.appveyor.com/project/matwey/fips3)
+1. Wait for [![Build Status](https://travis-ci.org/matwey/fips3.svg?branch=master)](https://travis-ci.org/matwey/fips3)  and [![Build Status](https://ci.appveyor.com/api/projects/status/github/matwey/fips3?branch=master&svg=true)](https://ci.appveyor.com/project/matwey/fips3)
+
 
 ### Homebrew Caskroom
 1. Check no PR is open in [Homebrew Casroom repo](https://github.com/Homebrew/homebrew-cask/pulls?utf8=✓&q=is%3Apr+fips)
