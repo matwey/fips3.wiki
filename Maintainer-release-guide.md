@@ -15,15 +15,15 @@ Go to `CMakeLists.txt` and `dist/freedesktop/space.fips.Fips.metainfo.xml` to up
 2. `cask-repair -v 3.x.x fips`
 
 ### Flatpack
-1. fork <https://github.com/flathub/space.fips.Fips>
-2. update `space.fips.Fips.appdata.xml` and `space.fips.Fips.json`
-3. try local build 
+1. Fork <https://github.com/flathub/space.fips.Fips>
+2. Update version in `space.fips.Fips.json`
+3. Try local build 
 ```
 flatpak install flathub org.kde.Sdk//5.12
 flatpak-builder ./t space.fips.Fips.json
 flatpak-builder --run ./t/ space.fips.Fips.json fips
 ```
-4. Create pull request to `https://github.com/flathub/space.fips.Fips`
+4. Commit the changes and create pull request to `https://github.com/flathub/space.fips.Fips`
 
 ### openSUSE
 1. `osc branch science fips`
