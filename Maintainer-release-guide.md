@@ -29,3 +29,7 @@ Go to `CMakeLists.txt` and `dist/freedesktop/space.fips.Fips.metainfo.xml` to up
 7. `osc build --clean --local`
 8. `osc commit`
 9. `osc sr —cleanup`
+
+### Fedora
+1. ???
+2. PROFIT
