@@ -17,7 +17,12 @@ Go to `CMakeLists.txt` and `dist/freedesktop/space.fips.Fips.metainfo.xml` to up
 ### Flatpack
 1. fork <https://github.com/flathub/space.fips.Fips>
 2. update `space.fips.Fips.appdata.xml` and `space.fips.Fips.json`
-3. try local build `flatpak install flathub org.kde.Sdk//5.12`, `flatpak-builder ./t space.fips.Fips.json`, `test run flatpak-builder --run ./t/ space.fips.Fips.json fips`
+3. try local build 
+```
+flatpak install flathub org.kde.Sdk//5.12
+flatpak-builder ./t space.fips.Fips.json
+flatpak-builder --run ./t/ space.fips.Fips.json fips
+```
 4. Create pull request to `https://github.com/flathub/space.fips.Fips`
 
 ### openSUSE
