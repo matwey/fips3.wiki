@@ -21,15 +21,14 @@ Go to `CMakeLists.txt` and `dist/freedesktop/space.fips.Fips.metainfo.xml` to up
 4. Create pull request to `https://github.com/flathub/space.fips.Fips`
 
 ### openSUSE
-1. Go to opensuse:
-2. `osc branch science fips`
-3. `osc co home:matwey:branches:science/fips`
-4. Edit `_service`
-5. `osc service dr`
-6. drop old sources
-7. `osc build --clean --local`
-8. `osc commit`
-9. `osc sr —cleanup`
+1. `osc branch science fips`
+2. `osc co home:matwey:branches:science/fips`
+3. Edit version in `_service`
+4. Upload new sources `osc service dr`
+5. Drop old sources, and stage new for commit `osc ar`
+6. Try to rebuild locally `osc build --clean --local`
+7. `osc commit`
+8. `osc sr --cleanup`
 
 ### Fedora
 1. ???
