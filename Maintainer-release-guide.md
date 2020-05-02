@@ -4,7 +4,7 @@ Go to `CMakeLists.txt` and `dist/freedesktop/space.fips.Fips.metainfo.xml` to up
 ### Git tag
 1. Commit the changes with `git commit -a -v -S`
 2. Make signed tag `git tag -s 3.x.x`
-3. Push the changes `git push origin —tags`
+3. Push the changes `git push origin --tags`
 
 ### Wait for CI
 1. Wait for [![Build Status](https://travis-ci.org/matwey/fips3.svg?branch=master)](https://travis-ci.org/matwey/fips3)  and [![Build Status](https://ci.appveyor.com/api/projects/status/github/matwey/fips3?branch=master&svg=true)](https://ci.appveyor.com/project/matwey/fips3)
