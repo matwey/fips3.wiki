@@ -14,7 +14,7 @@ Go to `CMakeLists.txt` and `dist/freedesktop/space.fips.Fips.metainfo.xml` to up
 1. Check no PR is open in [Homebrew Casroom repo](https://github.com/Homebrew/homebrew-cask/pulls?utf8=✓&q=is%3Apr+fips)
 2. `cask-repair -v 3.x.x fips`
 
-### Flatpack
+### Flatpak
 1. Fork <https://github.com/flathub/space.fips.Fips>
 2. Update version in `space.fips.Fips.json`
 3. Try local build 
@@ -36,5 +36,8 @@ flatpak-builder --run ./t/ space.fips.Fips.json fips
 8. `osc sr --cleanup`
 
 ### Fedora
-1. ???
-2. PROFIT
+1. `fedpkg clone fips`
+2. Update `fips.spec` and `sources`
+3. Commit the changes
+4. Try scratch build `fedpkg scratch-build --srpm`
+5. Push the changes `git push` and trigger the build `fedpkg build`
