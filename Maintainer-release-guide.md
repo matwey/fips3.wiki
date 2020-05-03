@@ -37,7 +37,11 @@ flatpak-builder --run ./t/ space.fips.Fips.json fips
 
 ### Fedora
 1. `fedpkg clone fips`
-2. Update `fips.spec` and `sources`
+2. Update `fips.spec` and sources:
+```
+fedpkg new-sources
+fedpkg upload
+```
 3. Commit the changes
 4. Try scratch build `fedpkg scratch-build --srpm`
 5. Push the changes `git push` and trigger the build `fedpkg build`
